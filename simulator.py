@@ -19,10 +19,10 @@ def stimulate_PCR(template, forward_primer, reverse_primer, cycles):
     # Number of copies after given cycle 
     copies= 2 ** cycles 
     
-    print(f"Template: {template}")
-    print(f"Forward primer: {forward_primer}")
-    print(f"Reverse primer: {reverse_primer}")
-    print(f"Amplified fragment: {amplicon}")
+    print(f"Template:", template)
+    print(f"Forward primer:", forward_primer )
+    print(f"Reverse primer:", reverse_primer)
+    print(f"Amplified fragment:", amplicon)
     print("Length of Amplicon:", len(amplicon), "bp")
     print(f"After {cycles} cycles, number of copies: {copies}")
 
@@ -35,6 +35,21 @@ cycles = int(input("Enter the number of cycles for PCR: "))
 
 stimulate_PCR(template_DNA,forward_primer, reverse_primer, cycles)
 
+#INPUT EXAMPLE 
+#Enter template DNA: AGTACCTAGGATGCGTAACTGCTAGCTTACGGATCACCGATTCGTAG
+#Enter forward primer: ATGCGT
+#Enter reverse primer: CGAATC
+#Enter the number of cycles for PCR: 4
+
+
+# OUTPUT OF INPUT EXAMPLE 
+#Template: AGTACCTAGGATGCGTAACTGCTAGCTTACGGATCACCGATTCGTAG
+#Forward primer: ATGCGT
+#Reverse primer: CGAATC
+#Amplified fragment: ATGCGTAACTGCTAGCTTACGGATCACCGATTCG
+#Length of Amplicon: 34 bp
+#After 4 cycles, number of copies: 16
+#('ATGCGTAACTGCTAGCTTACGGATCACCGATTCG', 16)
 
 
 
